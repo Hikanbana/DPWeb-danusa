@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Basics</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 24px;
+      background-color: pink;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      color: white;
+      text-align: center;
+      font-size: 4rem;
+      margin-top: 0;
+      margin-bottom: 32px;
+    }
+    .shops {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 32px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+    .shop-card {
+      text-align: center;
+    }
+    .shop-card img {
+      display: block;
+      width: 260px;
+      height: 180px;
+      padding: 16px;
+      box-sizing: border-box;
+      background-color: #ffffff;
+      border-radius: 12px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+    .shop-card a {
+      color: #111111;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .shop-card a:hover {
+      text-decoration: underline;
+    }
+    hr {
+      border: none;
+      border-top: 2px solid #ffffff;
+      width: 100%;
+      margin: 24px 0 12px;
+    }
+    .footer {
+      text-align: right;
+      font-style: italic;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+  <h1>Basics ★</h1>
+  <div class="shops">
+    <div class="shop-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg" alt="Amazon">
+      <a href="https://www.amazon.com">Amazon</a>
+    </div>
+    <div class="shop-card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Shopee_logo.svg" alt="Shopee">
+      <a href="https://shopee.co.th">Shopee</a>
+    </div>
+  </div>
+  <hr>
+  <div class="footer">&copy; danusa 2026</div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 16px;
+  background-color: #ffffff;
+}
+
+button {
+  padding: 8px 14px;
+  font-size: 16px;
+  cursor: pointer;
+}

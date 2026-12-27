@@ -1,0 +1,47 @@
+html, body {
+margin: 0;
+padding: 0;
+width: 100%;
+height: 100%;
+}
+
+table {
+width: 100%;
+height: 100%;
+border-collapse: collapse;
+table-layout: fixed;
+}
+
+td {
+width: 50%;
+padding: 24px;
+font-family: Arial, sans-serif;
+font-size: clamp(18px, 3vw, 32px);
+text-align: center;
+vertical-align: middle;
+box-sizing: border-box;
+overflow-wrap: anywhere;
+}
+
+.dog-cell {
+background-color: #2563eb;
+color: #ffffff;
+}
+
+.cat-cell {
+background-color: #f97316;
+color: #1f1610;
+}
+
+@media (max-width: 600px) {
+tr {
+display: flex;
+flex-direction: column;
+height: 100%;
+}
+
+td {
+width: 100%;
+flex: 1;
+}
+}
